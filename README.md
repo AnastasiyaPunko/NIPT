@@ -1,7 +1,7 @@
 # NIPT
 
 
-FASTQ files - https://drive.google.com/drive/folders/1D0s7DeyD4LcnUK6LGEUXQueW1XGZAgK-?usp=sharing <br>
+FASTQ files (17/12/26) - https://drive.google.com/drive/folders/1D0s7DeyD4LcnUK6LGEUXQueW1XGZAgK-?usp=sharing <br>
 FASTQ files (2st run) - https://drive.google.com/drive/folders/1QnUsstXT5f03PMuDAHovl9yUp5iOX0eb?usp=sharing <br>
 FASTQ files (1st run) - https://drive.google.com/drive/folders/1E1CUMA9JTtaJsapR9Te8VS24loVCz7FS?usp=sharing
 
